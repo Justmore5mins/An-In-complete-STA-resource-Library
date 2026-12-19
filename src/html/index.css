@@ -1,0 +1,37 @@
+div.hero{
+    width: 100vw;
+    height: 92vh;
+    position: relative;
+    top: 8vh;
+}
+
+div.hero div.guide{
+    position: absolute;
+    left: 5vw;
+    top: 50%;
+    transform: translateY(calc(-50% - 8vh));
+    font-weight: 500;
+}
+
+div.guide button{
+    background-color: #80b5b0;
+    color: #192524;
+    border: 2px solid #4c515c;
+    font-size: 2rem;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+div.hero div h1{
+    font-size: 4rem;
+}
+
+div.hero p{
+    position: absolute;
+    left: 50%;
+    bottom: 2vh;
+    transform: translateX(-50%);
+    font-size: 15px;
+    color: gray;
+}
