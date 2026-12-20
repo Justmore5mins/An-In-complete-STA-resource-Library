@@ -2,6 +2,7 @@
 
 :root{
     --line-color: #4b6479;
+    --main-text-color: white;
 }
 
 html, body{
@@ -15,7 +16,7 @@ html, body{
 body{
     font-family: "Google Sans", "Noto Sans TC", sans-serif;
     background-color: #011627;
-    color: white;
+    color: var(--main-text-color);
     width: 100%;
     margin: 0;
     padding-top: 60px;
@@ -82,6 +83,14 @@ hr{
     background-color: var(--line-color);
 }
 
+a{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #82aaff;
+    text-decoration: none;
+}
+
 ::selection{
     background-color: #365A7A;
 }
@@ -90,13 +99,28 @@ hr{
 
 card{
     display: block;
-    background-color: rgba(4, 93, 166, 0.6);
-    border-left: 4px solid #2c9dfa;
     padding: 1rem 2rem;
     margin: 2rem 0;
 }
 
+card h2{
+    font-size: 2rem;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
 card p{
+    font-size: 1.6rem;
     text-indent: 0;
 }
 
+card.info{
+    background-color: #122d42;
+    border-left: 4px solid #6892e0;
+}
+
+card.success{
+    background-color:rgba(46, 176, 26,0.6);
+    border-left: 4px solid #26e708;
+}
