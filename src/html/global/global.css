@@ -85,3 +85,18 @@ hr{
 ::selection{
     background-color: #365A7A;
 }
+
+/* Custom elements */
+
+card{
+    display: block;
+    background-color: rgba(4, 93, 166, 0.6);
+    border-left: 4px solid #2c9dfa;
+    padding: 1rem 2rem;
+    margin: 2rem 0;
+}
+
+card p{
+    text-indent: 0;
+}
+
