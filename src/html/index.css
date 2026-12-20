@@ -1,3 +1,5 @@
+@import "global/global.css";
+
 div.hero{
     width: 100vw;
     height: calc(100vh - 60px);
@@ -15,7 +17,7 @@ div.hero div.guide{
 
 div.guide button{
     color: #011627;
-    border: 2px solid #4c515c;
+    border: 2px solid var(--line-color);
     font-size: 2rem;
     padding: 12px 22px;
     border-radius: 8px;
