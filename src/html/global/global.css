@@ -5,6 +5,10 @@
     --main-text-color: white;
 }
 
+* {
+    scroll-margin-top: 60px;
+}
+
 html, body{
     overflow-x: hidden;
     max-width: 100%;
@@ -48,12 +52,15 @@ nav > div.left{
 
 nav > div.right{
     font-size: 0.8rem;
-    color: lightgray;
     display: flex;
     margin-left: auto;
     margin-right: 3vw;
     flex-direction: row;
     gap: 1rem;
+}
+
+nav > div.right h1{
+    color: lightgray;
 }
 
 /* Global Style Configuration */
@@ -101,9 +108,10 @@ footer {
     flex-direction: row;
     align-items: center;
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+    bottom: 0;
     padding-bottom: 2rem;
+    width: 100%;
+    justify-content: center;
 
     font-size: 1.4rem;
     color: #4a799f;
@@ -111,32 +119,40 @@ footer {
 
 /* Custom elements */
 
-card{
-    display: block;
-    padding: 1rem 2rem;
-    margin: 2rem 0;
+card {
+  display: block;
+  padding: 1rem 2rem;
+  margin: 2rem 0;
+  border-left: 4px solid;
+  border-radius: 6px;
 }
 
-card h2{
-    font-size: 2rem;
-    font-weight: 400;
-    margin: 0;
-    padding: 0;
+card h2 {
+  font-size: 2rem;
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
 }
 
-card p{
-    font-size: 1.6rem;
-    text-indent: 0;
+card p {
+  font-size: 1.6rem;
+  text-indent: 0;
 }
 
-card.info{
-    background-color: #122d42;
-    border-left: 4px solid #6892e0;
+card.info {
+  background-color: #122d42;
+  border-color: #6892e0;
+  color: #d6deeb;
 }
 
-card.success{
-    background-color:rgba(46, 176, 26,0.6);
-    border-left: 4px solid #26e708;
+card.success {
+  background-color: #103b35;
+  border-color: #21c7a8;
+  color: #7fdbca;
 }
 
-
+card.danger {
+  background-color: #3b1d2b;
+  border-color: #ef5350;
+  color: #ffb4b4;
+}
