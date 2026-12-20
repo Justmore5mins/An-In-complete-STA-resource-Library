@@ -95,6 +95,19 @@ a{
     background-color: #365A7A;
 }
 
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-bottom: 2rem;
+
+    font-size: 1.4rem;
+    color: #4a799f;
+}
+
 /* Custom elements */
 
 card{
@@ -124,3 +137,5 @@ card.success{
     background-color:rgba(46, 176, 26,0.6);
     border-left: 4px solid #26e708;
 }
+
+
