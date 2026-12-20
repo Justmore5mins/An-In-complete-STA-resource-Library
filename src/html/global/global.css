@@ -107,7 +107,7 @@ footer {
     display: flex;
     flex-direction: row;
     align-items: center;
-    position: absolute;
+    position: relative;
     bottom: 0;
     padding-bottom: 2rem;
     width: 100%;
