@@ -16,7 +16,7 @@ window.addEventListener("DOMContentLoaded", () => {
     nav.innerHTML = `
         <div class="desktop">
             <div class="left">
-                <h1>這是一個（不）完整的特殊選才資源網</h1>
+                <a href="/"><h1>這是一個（不）完整的特殊選才資源網</h1></a>
 
             </div>
             <div class="right">
