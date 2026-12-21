@@ -59,6 +59,7 @@ nav div.desktop{
     display: flex;
     flex-direction: row;
     align-items: center;
+    height: 100%;
 }
 
 nav div.desktop div.left{
