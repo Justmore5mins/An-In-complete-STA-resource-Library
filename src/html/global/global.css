@@ -110,12 +110,12 @@ nav .mobile .contents {
 /* Global Style Configuration */
 
 h1{
-    font-size: 2.8rem;
+    font-size: 40px;
     font-weight: 400;
 }
 
 p{
-    font-size: 1.8rem;
+    font-size: 20px;
     margin-top: 0.5rem;
     text-indent: 3.6rem;
     text-align: justify;
@@ -187,12 +187,6 @@ card.info {
   background-color: #122d42;
   border-color: #6892e0;
   color: #d6deeb;
-}
-
-card.success {
-  background-color: #103b35;
-  border-color: #21c7a8;
-  color: #7fdbca;
 }
 
 card.danger {

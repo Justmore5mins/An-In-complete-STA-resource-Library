@@ -44,9 +44,6 @@ details[open] summary {
     margin-bottom: 0rem;
 }
 
-details p{
-    text-indent: 1.2rem;
-}
 
 @media screen and (max-width: 900px){
     div.content {
