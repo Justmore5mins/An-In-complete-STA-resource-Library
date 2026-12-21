@@ -14,22 +14,28 @@ window.addEventListener("DOMContentLoaded", () => {
     const nav = document.createElement("nav");
 
     nav.innerHTML = `
-        <div class="left">
-        <a href="/" style='color:white;'><h1>一個（不）完整的特殊選才資源網</h1></a>
-        </div>
+        <div class="desktop">
+            <div class="left">
+                <h1>這是一個（不）完整的特殊選才資源網</h1>
 
-        <div class="right">
-        <a href="/preface/index.html">
-            <h1>你應該要知道的事</h1>
-        </a>
-        <a href="/instructions/index.html">
-            <h1>特選準備指南</h1>
-        </a>
-        <a href="/experience/index.html">
-            <h1>我的特選心得</h1>
-        </a>
+            </div>
+            <div class="right">
+                <a href="/preface/index.html"><h1>特選前須知</h1></a> 
+                <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
+                <a href="/experience/index.html"><h1>我的特選心得</h1></a> 
+            </div>
+        </div>
+        <div class="mobile">
+            <details>
+                <summary>一個（不）完整的特殊選才資源網</summary>
+                <div class="contents"> 
+                    <a href="/preface/index.html"><h1>特選前須知</h1></a> 
+                    <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
+                    <a href="/experience/index.html"><h1>我的特選心得</h1></a> 
+                </div>
+            </details>
         </div>
     `;
 
-    //document.body.insertAdjacentElement("afterbegin", nav);
+    document.body.insertAdjacentElement("afterbegin", nav);
 });

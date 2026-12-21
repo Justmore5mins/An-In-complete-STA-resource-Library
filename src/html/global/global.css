@@ -44,9 +44,15 @@ nav {
     z-index: 100;
 }
 
-nav  h1 {
+nav  a{
+    justify-content: center;
+}
+
+nav h1{
     font-size: 2rem;
-    margin: 0;
+    margin: 1rem;
+    color: lightgray;
+    text-align: center;
 }
 
 nav div.desktop{
@@ -65,11 +71,35 @@ nav div.desktop div.right{
     display: flex;
     flex-direction: row;
     gap: 1rem;
-    
 }
 
-nav div.desktop div.right a{
-    color: lightgray; 
+
+nav div.mobile{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav div.mobile details {
+    position: relative;
+    height: auto;
+}
+
+nav div.mobile details summary{
+    list-style: none;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+nav .mobile .contents {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #002d50;
+    width: 100vw;
 }
 
 
