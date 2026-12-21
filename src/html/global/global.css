@@ -85,12 +85,14 @@ nav div.mobile{
 nav div.mobile details {
     position: relative;
     height: auto;
+    border: none;
 }
 
 nav div.mobile details summary{
     list-style: none;
     text-align: center;
     font-size: 1.8rem;
+    color: white;
 }
 
 nav .mobile .contents {

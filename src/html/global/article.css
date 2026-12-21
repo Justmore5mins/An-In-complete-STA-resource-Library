@@ -49,12 +49,12 @@ details p{
 }
 
 @media screen and (max-width: 900px){
-    div.section {
-        width: 100%;
+    div.content {
+        width: 90vw;
     }
 
     section {
-        width: 90%;
+        width: 100%;
     }
 }
 

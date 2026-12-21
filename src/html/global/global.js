@@ -32,6 +32,7 @@ window.addEventListener("DOMContentLoaded", () => {
                     <a href="/preface/index.html"><h1>特選前須知</h1></a> 
                     <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
                     <a href="/experience/index.html"><h1>我的特選心得</h1></a> 
+                    <a href="/"><h1>首頁</h1></a>
                 </div>
             </details>
         </div>
