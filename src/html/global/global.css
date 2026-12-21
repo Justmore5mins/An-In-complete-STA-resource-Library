@@ -78,14 +78,15 @@ nav div.mobile{
     width: 100%;
     height: 100%;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    align-content: space-around;
+    display: none;
 }
 
 nav div.mobile details {
     position: relative;
     height: auto;
     border: none;
+    margin: 0;
 }
 
 nav div.mobile details summary{
@@ -202,6 +203,9 @@ card.danger {
 /* RWD */
 
 @media screen and (max-width: 900px){
+    nav div.mobile {
+        display: block;
+    }
     footer {
         font-size: 1rem;
     }
