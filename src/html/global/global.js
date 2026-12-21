@@ -31,5 +31,5 @@ window.addEventListener("DOMContentLoaded", () => {
         </div>
     `;
 
-    document.body.insertAdjacentElement("afterbegin", nav);
+    //document.body.insertAdjacentElement("afterbegin", nav);
 });

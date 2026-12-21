@@ -36,38 +36,42 @@ body {
 nav {
     position: fixed;
     top: 0%;
-
     width: 100%;
     height: 60px;
-
-    background-color: #002d50;
+    background-color: rgb(0, 45, 80);
     border-bottom: 2px solid #4c515c;
 
+    z-index: 100;
+}
+
+nav  h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+nav div.desktop{
     display: flex;
+    flex-direction: row;
     align-items: center;
-    z-index: 114514;
 }
 
-nav h1{
-    font-size: 1.8rem;
+nav div.desktop div.left{
+    margin: 1rem;
 }
 
-nav > div.left{
-    margin-left: 3vw;
-}
-
-nav > div.right{
-    font-size: 0.8rem;
-    display: flex;
+nav div.desktop div.right{
     margin-left: auto;
-    margin-right: 3vw;
+    margin-right: 2rem;
+    display: flex;
     flex-direction: row;
     gap: 1rem;
+    
 }
 
-nav > div.right h1{
-    color: lightgray;
+nav div.desktop div.right a{
+    color: lightgray; 
 }
+
 
 /* Global Style Configuration */
 
@@ -122,10 +126,6 @@ footer {
     color: #4a799f;
 }
 
-section {
-    padding: 0;
-    margin: 0;
-}
 
 /* Custom elements */
 
@@ -165,4 +165,16 @@ card.danger {
   background-color: #3b1d2b;
   border-color: #ef5350;
   color: #ffb4b4;
+}
+
+/* RWD */
+
+@media screen and (max-width: 900px){
+    footer {
+        font-size: 1rem;
+    }
+
+    nav div.desktop{
+        display: none;
+    }
 }

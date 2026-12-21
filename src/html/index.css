@@ -50,3 +50,11 @@ div.block h1{
     margin: 0;
 }
 
+/* RWD */
+
+@media screen and (max-width: 900px){
+    div.block {
+        width: 90%;
+    }
+}
+
