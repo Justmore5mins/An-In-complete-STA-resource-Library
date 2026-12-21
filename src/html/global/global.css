@@ -122,6 +122,11 @@ footer {
     color: #4a799f;
 }
 
+section {
+    padding: 0;
+    margin: 0;
+}
+
 /* Custom elements */
 
 card {

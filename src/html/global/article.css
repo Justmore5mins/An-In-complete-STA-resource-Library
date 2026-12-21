@@ -18,3 +18,32 @@ div.content {
 div.content h1{
     margin-bottom: 0;
 }
+
+mark {
+    background-color: #ffd166;
+    color: #011627;
+    padding: 0 0.2em;
+    border-radius: 3px;
+}
+
+details {
+    background: #122d42;
+    border: 1px solid var(--line-color);
+    border-radius: 6px;
+    padding: 1rem 2rem;
+    margin: 2rem 0;
+}
+
+summary {
+    cursor: pointer;
+    color: #82aaff;
+    font-size: 1.8rem;
+}
+
+details[open] summary {
+    margin-bottom: 0rem;
+}
+
+details p{
+    text-indent: 1.2rem;
+}
