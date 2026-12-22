@@ -3,7 +3,7 @@ window.addEventListener("DOMContentLoaded", () => {
     const footer = document.createElement("footer");
 
     footer.innerHTML = `
-        &copy; 2026-2027 Justmore5mins, Licensed under &nbsp;
+        &copy; 2026-2027 Justmore5mins. Licensed under &nbsp;
         <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
         CC BY-NC-ND 4.0
         </a>.
