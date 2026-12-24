@@ -4,8 +4,8 @@ window.addEventListener("DOMContentLoaded", () => {
 
     footer.innerHTML = `
         &copy; 2026-2027 Justmore5mins. Licensed under &nbsp;
-        <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
-        CC BY-NC-ND 4.0
+        <a href="https://creativecommons.org/licenses/by-nc/4.0/">
+        CC BY-NC 4.0
         </a>.
     `;
 
@@ -22,7 +22,7 @@ window.addEventListener("DOMContentLoaded", () => {
             <div class="right">
                 <a href="/preface/index.html"><h1>特選前須知</h1></a> 
                 <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
-                <a href="/experience/index.html"><h1>我的特選心得</h1></a> 
+                <a href="/experience/index.html"><h1>各路電神的特選心得</h1></a> 
             </div>
         </div>
         <div class="mobile">
@@ -31,7 +31,7 @@ window.addEventListener("DOMContentLoaded", () => {
                 <div class="contents"> 
                     <a href="/preface/index.html"><h1>特選前須知</h1></a> 
                     <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
-                    <a href="/experience/index.html"><h1>我的特選心得</h1></a> 
+                    <a href="/experience/index.html"><h1>各路電神的特選心得</h1></a> 
                     <a href="/"><h1>首頁</h1></a>
                 </div>
             </details>
