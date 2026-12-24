@@ -117,7 +117,7 @@ h1{
 p{
     font-size: 20px;
     margin-top: 0.5rem;
-    text-indent: 40px;
+    text-indent: 3.6rem;
     text-align: justify;
     margin-bottom: 0;
     line-height: 150%;
@@ -192,6 +192,12 @@ card.danger {
   background-color: #3b1d2b;
   border-color: #ef5350;
   color: #ffb4b4;
+}
+
+card.warning {
+    background-color: #382d1c;
+    border-color: #ffca70;
+    color: #ffe0a6;
 }
 
 /* RWD */
