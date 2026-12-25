@@ -200,6 +200,18 @@ card.warning {
     color: #ffe0a6;
 }
 
+card.success {
+    background-color: #10332e;
+    border-left: 4px solid #21c7a8;
+    border-radius: 6px;
+    color: #c3e8dc;
+}
+
+card.success h2 {
+    color: #7fdbca;
+}
+
+
 /* RWD */
 
 @media screen and (max-width: 900px){
