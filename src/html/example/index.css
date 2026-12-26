@@ -1,72 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@200..900&display=swap');
-@import url('https://c.webfontfree.com/css/PMingLiU.css');
+@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500&family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;500&display=swap');
 
-section.kai p{
-    font-family: "LXGW WenKai TC", serif;
-    font-weight: 500;
-}
+section.kai p { font-family: "LXGW WenKai TC", serif; }
+section.sung p { font-family: "Noto Serif TC", serif; }
+section.round p { font-family: "Chiron GoRound TC", sans-serif; }
+section.hei p { font-family: "Noto Sans TC", sans-serif; }
 
-section.sung p{
-    font-family: "Noto Serif TC", serif;
-}
-
-section.round p{
-    font-family: "Chiron GoRound TC", sans-serif;
-}
-
-section.kai p{
-    font-family: "LXGW WenKai TC", sans-serif;
-}
-
-section.hei p{
-    font-family: "Noto Sans TC", sans-serif;
-}
-
-
-select {
-    appearance: none;
-    color-scheme: dark;
-
-    font: inherit;
-    font-size: 1.4rem;
-    color: #d6deeb;
-
-    background-color: #122d42;
-    background-image:
-        linear-gradient(45deg, transparent 50%, #82aaff 50%),
-        linear-gradient(135deg, #82aaff 50%, transparent 50%);
-    background-position:
-        calc(100% - 18px) 50%,
-        calc(100% - 12px) 50%;
-    background-size: 6px 6px;
-    background-repeat: no-repeat;
-
-    border: 1px solid #4b6479;
-    border-radius: 8px;
-    padding: 0.7rem 3rem 0.7rem 1rem;
-    margin: 1rem 0;
-
-    cursor: pointer;
-    transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
-}
-
-select:hover {
-    background-color: #18354c;
-    border-color: #82aaff;
-}
-
-select:focus-visible {
-    outline: none;
-    border-color: #82aaff;
-    box-shadow: 0 0 0 3px rgb(130 170 255 / 20%);
-}
-
-select:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-select option {
-    background-color: #122d42;
-    color: #d6deeb;
-}
+select { color: var(--text); background: var(--surface); border: 1px solid var(--line-color); border-radius: 8px; padding: 0.6rem 1rem; margin: 0.75rem 0; cursor: pointer; }
+select:hover { border-color: var(--accent); }
+select:disabled { opacity: 0.5; cursor: not-allowed; }
