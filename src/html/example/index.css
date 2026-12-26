@@ -1,10 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500&family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;500&display=swap');
 
-section.kai p { font-family: "LXGW WenKai TC", serif; }
-section.sung p { font-family: "Noto Serif TC", serif; }
-section.round p { font-family: "Chiron GoRound TC", sans-serif; }
-section.hei p { font-family: "Noto Sans TC", sans-serif; }
+section.kai p {
+    font-family: "LXGW WenKai TC", serif;
+}
+section.sung p {
+    font-family: "Noto Serif TC", serif;
+}
+section.round p {
+    font-family: "Chiron GoRound TC", sans-serif;
+}
+section.hei p {
+    font-family: "Noto Sans TC", sans-serif;
+}
 
-select { color: var(--text); background: var(--surface); border: 1px solid var(--line-color); border-radius: 8px; padding: 0.6rem 1rem; margin: 0.75rem 0; cursor: pointer; }
-select:hover { border-color: var(--accent); }
-select:disabled { opacity: 0.5; cursor: not-allowed; }
+select {
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line-color);
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    margin: 0.75rem 0;
+    cursor: pointer;
+}
+select:hover {
+    border-color: var(--accent);
+}
+select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

@@ -1,13 +1,53 @@
-@import "global/article.css";
+@import "/global/article.css";
 
-div.hero { min-height: calc(80vh - var(--nav-height)); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 3rem max(1.25rem, calc((100% - var(--reading-width)) / 2)); background: radial-gradient(ellipse at 85% 25%, var(--surface-raised) 0%, transparent 55%); }
-div.hero h1 { font-size: clamp(2.2rem, 5vw, 4rem); margin: 0 0 1.5rem; }
-div.hero button { font-size: 1rem; }
-div.hero p { margin-top: 2rem; color: var(--muted); font-size: 0.875rem; }
+div.hero {
+    min-height: calc(80vh - var(--nav-height));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem max(1.25rem, calc((100% - var(--reading-width)) / 2));
+    background: radial-gradient(ellipse at 85% 25%, var(--surface-raised) 0%, transparent 55%);
+}
+div.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    margin: 0 0 1.5rem;
+}
+div.hero button {
+    font-size: 1rem;
+}
+div.hero p {
+    margin-top: 2rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+}
 
-.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-button.secondary { background: var(--surface); color: var(--text); border-color: var(--line-color); }
-button.secondary:hover { background: var(--surface-hover); }
- .linked-cards card h2 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
-.linked-cards card:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
-.linked-cards card h2 a, .linked-cards card h2 a:hover { color: #fff; }
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+button.secondary {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--line-color);
+}
+button.secondary:hover {
+    background: var(--surface-hover);
+}
+.linked-cards card h2 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+.linked-cards card:focus-within {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+.linked-cards card h2 a {
+    color: var(--link-color);
+}
+.linked-cards card h2 a:hover {
+    color: var(--highlight);
+}
