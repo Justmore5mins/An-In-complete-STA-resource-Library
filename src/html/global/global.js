@@ -4,8 +4,8 @@ window.addEventListener("DOMContentLoaded", () => {
 
     footer.innerHTML = `
         &copy; 2026-2027 Justmore5mins. Licensed under &nbsp;
-        <a href="https://creativecommons.org/licenses/by-nc/4.0/">
-        CC BY-NC 4.0
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+        CC BY-NC-SA 4.0
         </a>.
     `;
 
