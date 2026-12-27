@@ -1,20 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500&family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500&family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;500&family=Inter:wght@400;500&family=Roboto:wght@400;500&family=Merriweather:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Huninn&family=Iansui&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500&display=swap');
 
 section p {
-    text-indent: 2.125rem;
-}
-
-section.kai p {
-    font-family: "LXGW WenKai TC", serif;
-}
-section.sung p {
-    font-family: "Noto Serif TC", serif;
-}
-section.round p {
-    font-family: "Chiron GoRound TC", sans-serif;
-}
-section.hei p {
-    font-family: "Noto Sans TC", sans-serif;
+    text-indent: 40px;
 }
 
 select {
@@ -32,4 +21,8 @@ select:hover {
 select:disabled {
     opacity: 0.5;
     cursor: not-allowed;
+}
+
+#font-preview p, #english-essay p {
+    font-family: var(--preview-font, inherit);
 }

@@ -1,5 +1,8 @@
 <!DOCTYPE html>
+<html lang="zh-TW">
 <head>
+    <meta charset="utf-8">
+    <meta name="description" content="來看看有哪些字型可以玩吧">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="/global/global.css">
@@ -8,7 +11,7 @@
     <script src="index.js"></script>
     <link rel="stylesheet" href="index.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>關於特選，你應該知道的事</title>
+    <title>字型示範頁面</title>
 </head>
 
 <body>
@@ -17,33 +20,29 @@
         <hr>
         <span>文章節錄並改編自：<a href="https://files.justmore5mins.com/application/public.dark">我的公開書審</a></span>
         <br>
-        <p style="text-indent: 0;">字型採用 Google Fonts 服務，詳細字型代碼為</p>
-        <ul>
-            <li>楷體：LXGW WenKai TC</li>
-            <li>宋體：Noto Serif TC</li>
-            <li>圓體：Chiron GoRound TC</li>
-            <li>黑體：Noto Sans TC</li>
-        </ul>
+        <p>本預覽頁面採用 <a href="https://fonts.google.com/">Google Fonts</a> 的網路字型服務，可以透過下面的選單來選擇你想要預覽的字型。</p>
+        <select id="font-select" name="fonts">
+            <option value="kai" data-source="https://fonts.google.com/specimen/LXGW+WenKai+TC" data-name="LXGW WenKai TC">楷體 · LXGW WenKai TC</option>
+            <option value="sung" data-source="https://fonts.google.com/specimen/Noto+Serif+TC" data-name="Noto Serif TC">宋體 · Noto Serif TC</option>
+            <option value="hei" data-source="https://fonts.google.com/specimen/Noto+Sans+TC" data-name="Noto Sans TC">黑體 · Noto Sans TC</option>
+            <option value="iansui" data-source="https://fonts.google.com/specimen/Iansui" data-name="Iansui">芫荽體 · Iansui</option>
+            <option value="huninn" data-source="https://fonts.google.com/specimen/Huninn" data-name="Huninn">粉圓體 · Huninn</option>
 
-        <p style="text-indent: 0;">
-            在這邊可以切換顯示的字型
-        </p>
-        <select name="fonts">
-            <option value="kai">楷體</option>
-            <option value="sung">宋體</option>
-            <option value="round">圓體</option>
-            <option value="hei">黑體</option>
+
+
+
         </select>
+        <p>字型來源 · <a id="font-source" href="https://fonts.google.com/specimen/LXGW+WenKai+TC">LXGW WenKai TC</a></p>
 
-        <section class="kai">
+        <section id="font-preview" class="kai">
             <h2>內容</h2>
             <hr>
             <p>
-                為了撰寫這份申請動機，我首先先對系上所有公開的資料進行了一番深入淺出的探索與研究。從系所的創立宗旨、歷史沿革，到歷屆師長對於未來教育方向的展望，我都抱持著一顆相當虔誠且求知若渴的心，逐一進行閱讀與理解。為了確保自己能夠充分掌握系上的精神所在，我甚至將幾個已經看過的網頁重新點開了好幾次，每一次重返頁面，都能讓我對於先前看過的文字產生一種似曾相識的熟悉感。 
+                為了撰寫這份申請動機，我首先先對系上所有公開的資料進行了一番深入淺出的探索與研究。從系所的創立宗旨、歷史沿革，到歷屆師長對於未來教育方向的展望，我都抱持著一顆相當虔誠且求知若渴的心，逐一進行閱讀與理解。為了確保自己能夠充分掌握系上的精神所在，我甚至將幾個已經看過的網頁重新點開了好幾次，每一次重返頁面，都能讓我對於先前看過的文字產生一種似曾相識的熟悉感。
             </p>
             <p>
                 透過長時間的查詢、沉思與沉澱，我逐漸對於系所整體的面貌有了初步而又不失全面的認識。除了在這漫長的過程中有不小心打盹了一小段時間，以及偶爾因為過度專注而順勢瀏覽了一些與申請事宜關聯性較低的網頁之外，整體而言，還是相當順利的。我認為這些看似短暫的中途停歇，對於後續思想的重新整合，或多或少也起到了一定程度的作用。
-            </p.
+            </p>
             <p>
                 搜尋完系所願景、課程內容以及未來發展方向後，我將目標轉向交通狀況、生活機能、周邊餐飲等較為周邊的主題。畢竟，身為一名對未來抱持高度期待的申請者，我有必要對自己未來可能生活的環境進行一定程度的了解。從校門口的公車站牌，到附近便利商店的分布情形，乃至於午餐時段究竟有多少選擇，都是我在這段期間曾經認真思索過的問題。尤其是交通方面，我反覆比較了幾條不同的路線，並對其所需時間進行了相當粗略而又不失謹慎的估算。
             </p>
@@ -69,5 +68,52 @@
                 回顧整個申請動機的撰寫歷程，從最初的資料蒐集，到中期的思想醞釀，再到後期對標點符號的細部調整，我深刻地感受到，一份看似篇幅有限的申請資料，背後往往承載著申請者無數個日夜的心血。這段經歷也使我更加確信，自己在面對艱鉅任務時，具備持續投入時間、反覆思考，以及在進度停滯時暫時離開座位的能力。如今，經過如此漫長而又充實的準備過程，我對於自己的申請也有了相當程度的信心。相信各位師長在閱讀完上述內容之後，應當能夠充分感受到我在這份申請資料上所付出的時間、精力與誠意。至於實際的申請動機是什麼，可惜剩下的空白太小，我寫不下。
             </p>
         </section>
+
+        <section id="english-preview" lang="en">
+            <h2>English font preview</h2>
+            <hr>
+            <select id="english-font">
+                <option value="times" data-fallback="serif" data-source="https://learn.microsoft.com/en-us/typography/font-list/times-new-roman" data-name="Times New Roman">Serif · Times New Roman</option>
+                <option value="noto" data-source="https://fonts.google.com/specimen/Noto+Sans" data-name="Noto Sans">Sans serif · Noto Sans</option>
+                <option value="jetbrains" data-fallback="monospace" data-source="https://fonts.google.com/specimen/JetBrains+Mono" data-name="JetBrains Mono">Monospace · JetBrains Mono</option>
+                <option value="inter" data-source="https://fonts.google.com/specimen/Inter" data-name="Inter">Sans serif · Inter</option>
+                <option value="roboto" data-source="https://fonts.google.com/specimen/Roboto" data-name="Roboto">Sans serif · Roboto</option>
+                <option value="merriweather" data-fallback="serif" data-source="https://fonts.google.com/specimen/Merriweather" data-name="Merriweather">Serif · Merriweather</option>
+            </select>
+            <p>Font source · <a id="english-source" href="https://learn.microsoft.com/en-us/typography/font-list/times-new-roman">Times New Roman</a></p>
+            <article id="english-essay" class="times">
+            <p>
+                To write this statement of motivation, I first embarked on a thorough exploration of all the publicly available information about the department. I approached its founding principles, history, and the faculty’s visions for the future of education with an earnest and inquisitive mind. To make sure I fully understood the spirit of the department, I even reopened several pages I had already read. Each visit gave me a curious sense of familiarity with the words before me.
+            </p>
+            <p>
+                Through prolonged research, reflection, and contemplation, I gradually developed a preliminary yet fairly comprehensive understanding of the department. Aside from briefly dozing off during this lengthy process and occasionally becoming absorbed in pages of rather limited relevance to my application, everything went quite smoothly. I believe these seemingly short interruptions played some part in helping me reorganize my thoughts afterward.
+            </p>
+            <p>
+                Having explored the department’s vision, curriculum, and future directions, I turned my attention to such peripheral subjects as transportation, local amenities, and nearby dining options. As an applicant looking forward to the future, I felt it necessary to understand the environment in which I might one day live. From the bus stop outside the school gate to the distribution of convenience stores nearby, and even the number of lunch options available, these were all questions I considered seriously. In particular, I compared several commuting routes and made rather rough yet carefully considered estimates of their travel times.
+            </p>
+            <p>
+                Similarly, after several hours of searching, organizing, and summarizing, I arrived at a meaningful conclusion. However lofty one’s academic ambitions may be, one must still arrive in the classroom on time. To accomplish this, a thirst for knowledge must be accompanied by a suitable waking time and a transportation plan. Although this discovery may seem ordinary, it was a practically significant insight gained through extensive research and personal reflection.
+            </p>
+            <p>
+                Once I had collected all the information I needed and confirmed that there was nothing more to collect for the time being, I began writing my statement. At first, I opened the document with confidence, ready to pour several days’ worth of thought onto the page in one uninterrupted effort. Yet the moment I faced the blank page, I came to appreciate a curious gap between the richness of my thoughts and the number of words I could actually put down.
+            </p>
+            <p>
+                Throughout the process, I repeatedly revised my sentences, refined my diction, and elevated my ideas. To ensure that every sentence conveyed the feelings hidden in my heart, I spent a considerable amount of time deciding whether a particular sentence should use the word “hope” or “anticipation.” After much deliberation, I even concluded for a moment that both had their own irreplaceable meaning, so I deleted the entire sentence and reconsidered how to begin. I also paid close attention to the transitions between paragraphs, often rereading the previous paragraph to make sure I still understood what it intended to convey.
+            </p>
+            <p>
+                Over several days of labor, my thoughts matured as words were added and removed. Each revision brought me a deeper understanding of this statement. Sometimes, late at night, I would revisit what I had written during the day and feel slightly surprised that my earlier self had produced such sentences. Occasionally, after half an hour of deliberation, I would restore the deleted text exactly as it had been. Although the process was mentally demanding, it gave me a very concrete appreciation of my own patience and perseverance.
+            </p>
+            <p>
+                After several days of revision and self-examination, I finally completed the statement. I read it from beginning to end, took a short break, and read it from beginning to end once more. To be especially careful, I zoomed out to inspect the overall distribution of the paragraphs. Looking at the words I had typed individually with my own hands, I felt a sense of accomplishment that was difficult to describe in a few words.
+            </p>
+            <p>
+                This statement contains the full measure of my sincere motivation and carefully organized thoughts, accompanied by the most magnificent vocabulary I have ever used. I devoted considerable effort to everything from the subtlety of word choices and the arrangement of sentence lengths to certain deeper meanings that even I only began to understand on a second reading. Overall, I believe every reader who finishes this piece will feel compelled to admit me immediately. If, at any point, you paused to wonder what I was actually trying to express, then I suppose my efforts to achieve depth in writing have met with some initial success.
+            </p>
+            <p>
+                Looking back on the entire writing process, from the initial collection of information to the incubation of ideas and the final adjustments to punctuation, I deeply appreciate how a seemingly brief application can embody countless days and nights of an applicant’s effort. This experience has also reinforced my confidence in my ability to devote time to difficult tasks, think things through repeatedly, and temporarily leave my seat whenever progress stalls. Now, after such a long and fulfilling preparation process, I feel quite confident about my application. I trust that, having read the above, you will fully appreciate the time, energy, and sincerity I have invested in these materials. As for my actual motivation for applying, unfortunately, the remaining space is too small to write it down.
+            </p>
+        </article>
+        </section>
     </div>
 </body>
+</html>

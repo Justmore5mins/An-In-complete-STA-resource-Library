@@ -1,4 +1,4 @@
-:8080 {
+:80 {
     root * ./src/html
     file_server
 }
