@@ -20,18 +20,18 @@ window.addEventListener("DOMContentLoaded", () => {
 
             </div>
             <div class="right">
-                <a href="/preface/index.html"><h1>特選前須知</h1></a> 
-                <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
-                <a href="/experience/index.html"><h1>各路電神的特選心得</h1></a> 
+                <a href="/preface/"><h1>特選前須知</h1></a>
+                <a href="/instructions/"><h1>特選準備指南</h1></a>
+                <a href="/experience/"><h1>各路電神的特選心得</h1></a>
             </div>
         </div>
         <div class="mobile">
             <details>
                 <summary>一個（不）完整的特殊選才資源網</summary>
                 <div class="contents"> 
-                    <a href="/preface/index.html"><h1>特選前須知</h1></a> 
-                    <a href="/instructions/index.html"><h1>特選準備指南</h1></a> 
-                    <a href="/experience/index.html"><h1>各路電神的特選心得</h1></a> 
+                    <a href="/preface/"><h1>特選前須知</h1></a>
+                    <a href="/instructions/"><h1>特選準備指南</h1></a>
+                    <a href="/experience/"><h1>各路電神的特選心得</h1></a>
                     <a href="/"><h1>首頁</h1></a>
                 </div>
             </details>
