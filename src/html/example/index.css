@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500&family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;500&display=swap');
 
+section p {
+    text-indent: 2.125rem;
+}
+
 section.kai p {
     font-family: "LXGW WenKai TC", serif;
 }

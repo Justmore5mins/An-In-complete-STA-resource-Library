@@ -82,12 +82,12 @@ table a {
 }
 
 @media (max-width: 650px) {
-th, td {
-    padding: 0.5rem;
-    overflow-wrap: anywhere;
-}
-div.content, div.block {
-    width: calc(100% - 2rem);
-    margin-top: 1.5rem;
-}
+    th, td {
+        padding: 0.5rem;
+        overflow-wrap: anywhere;
+    }
+    div.content, div.block {
+        width: calc(100% - 2rem);
+        margin-top: 1.5rem;
+    }
 }

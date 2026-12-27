@@ -16,7 +16,6 @@
     --nav-height: 60px;
     --radius: 10px;
     --reading-width: 76ch;
-    --url-color: #8ecbff;
 }
 
 *, *::before, *::after {
@@ -59,7 +58,7 @@ p {
     margin: 0.75rem 0;
 }
 a {
-    color: var(--url-color);
+    color: var(--link-color);
     text-decoration: none;
 }
 
@@ -118,9 +117,6 @@ nav .right {
     display: flex;
     align-items: center;
     gap: 1.25rem;
-}
-nav a {
-    text-decoration: none;
 }
 nav h1 {
     margin: 0;
@@ -191,9 +187,6 @@ card h2 {
 card p {
     margin-bottom: 0;
 }
-card.info {
-    --card-color: #a8dadc;
-}
 card.danger {
     --card-color: #fb467b;
 }
@@ -205,10 +198,10 @@ card.success {
 }
 
 @media (max-width: 900px) {
-nav .desktop {
-    display: none;
-}
-nav .mobile {
-    display: block;
-}
+    nav .desktop {
+        display: none;
+    }
+    nav .mobile {
+        display: block;
+    }
 }
